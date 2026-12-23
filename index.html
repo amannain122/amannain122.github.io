@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aman Nain — Business & Data Analyst | Python, SQL, Power BI</title>
+<meta name="description" content="Aman Nain, Business & Data Analyst in Sudbury, Ontario. BI dashboards, Python, SQL, Power BI, DAX, machine learning and LLM agents. Open to data/BI and systems analyst roles.">
+<meta property="og:title" content="Aman Nain — Business & Data Analyst"><meta property="og:description" content="An analyst who ships, not just charts. BI dashboards, ML models and LLM agents."><meta property="og:type" content="website"><meta property="og:url" content="https://amannain122.github.io/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root{--bg:#0b1220;--card:#111a2e;--text:#e8eef8;--muted:#9db0cc;--accent:#38bdf8;--accent2:#34d399;--border:#1e2c47}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;background:rgba(11,18,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);z-index:10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;flex-wrap:wrap;gap:10px}
+nav b{font-size:18px}nav .links a{margin-left:18px;color:var(--muted);font-size:14px}
+.hero{padding:72px 0 48px}.badge{display:inline-block;background:#0f2e22;color:var(--accent2);border:1px solid #14532d;padding:4px 12px;border-radius:999px;font-size:13px}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.1;margin:18px 0 12px}h2{font-size:30px;margin:0 0 8px}h3{margin:0 0 6px}
+.lead{color:var(--muted);font-size:19px;max-width:760px}
+.btns{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}.btn{background:var(--accent);color:#06202f;padding:12px 20px;border-radius:10px;font-weight:700}.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--border)}
+section{padding:48px 0;border-top:1px solid var(--border)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px}
+.card p{color:var(--muted);margin:6px 0}.tag{display:inline-block;background:#16263f;color:#bcd7f5;padding:2px 9px;border-radius:999px;font-size:12px;margin:2px}
+.kpi{font-size:30px;font-weight:800}.kpilabel{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+canvas{max-height:340px}.muted{color:var(--muted)}footer{padding:36px 0;color:var(--muted);border-top:1px solid var(--border)}
+.timeline{border-left:2px solid var(--border);padding-left:20px}.timeline div{margin-bottom:20px}
+@media(max-width:600px){nav .links a{margin-left:10px}.hero{padding-top:44px}}
+</style></head><body>
+<nav><div class="wrap"><b>Aman Nain</b><div class="links"><a href="#dashboard">Dashboard</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+<div class="wrap">
+<header class="hero"><span class="badge">● Open to work — Data / BI Analyst · Systems Analyst</span>
+<h1>An analyst who ships,<br>not just charts.</h1>
+<p class="lead">I’m <strong>Aman Nain</strong>, a Business &amp; Data Analyst in Sudbury, Ontario. I turn messy operational data into dashboards, models and agents people use to decide — Python, SQL, Power BI and LLM tooling, end to end.</p>
+<div class="btns"><a class="btn" href="#projects">View projects</a><a class="btn ghost" href="https://github.com/amannain122">GitHub</a><a class="btn ghost" href="https://www.linkedin.com/in/amannain122">LinkedIn</a><a class="btn ghost" href="mailto:nainaman1200@gmail.com?subject=Data%2FBI%20role%20—%20Aman%20Nain">Email me</a></div></header>
+
+<section id="dashboard"><h2>Retail Sales Dashboard</h2><p class="muted">End-to-end BI project: Python ETL → star schema → SQL business questions → DAX measures → five-page Power BI design. Power BI foundations; the .pbix build is in progress. Data below is a clearly labelled synthetic sample modelled on retail operations.</p>
+<div class="grid">
+<div class="card"><div class="kpilabel">Net sales</div><div class="kpi">$5.38M</div><p>49,938 orders · 83,204 units</p></div>
+<div class="card"><div class="kpilabel">YoY growth</div><div class="kpi">+10.3%</div><p>2025 $2.82M vs 2024 $2.56M</p></div>
+<div class="card"><div class="kpilabel">Gross margin</div><div class="kpi">51.6%</div><p>Weighted discount 3.92%</p></div>
+<div class="card"><div class="kpilabel">Avg order value</div><div class="kpi">$107.72</div><p>Return rate 4.06%</p></div></div>
+<div class="grid"><div class="card"><h3>Monthly net sales</h3><canvas id="monthly"></canvas></div>
+<div class="card"><h3>Sales by category</h3><canvas id="category"></canvas><p>Footwear leads at $1.67M (31%); all top-5 products are Footwear. Stores are tightly balanced (~2% spread).</p></div></div>
+<p><a href="https://github.com/amannain122/retail-sales-powerbi-dashboard">View the project on GitHub →</a></p></section>
+
+<section id="projects"><h2>Featured projects</h2><div class="grid">
+<div class="card"><h3>Job Application Assistant Agent</h3><p>LLM agent with planner/tool architecture and TF-IDF evidence retrieval. Parses postings, scores fit with cited evidence (76.9% on demo), flags gaps honestly, drafts tailored materials — human approval always. CLI, Streamlit, Docker, tests.</p><span class="tag">LLM Agents</span><span class="tag">Python</span><span class="tag">RAG</span><p><a href="https://github.com/amannain122/job-application-assistant-agent">GitHub →</a></p></div>
+<div class="card"><h3>Credit Risk Analysis</h3><p>Loan-default prediction comparing Logistic Regression, Random Forest and XGBoost. Tuned XGBoost: <strong>91.4% accuracy, AUC 0.824</strong> on a 6,196-record test set. Dockerized Streamlit app.</p><span class="tag">XGBoost</span><span class="tag">scikit-learn</span><span class="tag">Docker</span><p><a href="https://github.com/amannain122/credit_risk_analysis">GitHub →</a></p></div>
+<div class="card"><h3>Insurance Claim Fraud Detection</h3><p>Anomaly detection (Isolation Forest, One-Class SVM) for fraudulent claims, framed honestly as an imbalanced-data triage baseline with a Flask/Docker pipeline.</p><span class="tag">Anomaly Detection</span><span class="tag">Flask</span><p><a href="https://github.com/amannain122/claim_fraud_detection">GitHub →</a></p></div>
+<div class="card"><h3>Sentiment Analysis — GRUs &amp; Transformers</h3><p>Tuned BiGRU and Transformer models for text sentiment with LIME interpretability, served via Flask + Docker Compose.</p><span class="tag">PyTorch</span><span class="tag">NLP</span><span class="tag">Transformers</span><p><a href="https://github.com/amannain122/transformers_and_RNN-s">GitHub →</a></p></div>
+</div></section>
+
+<section id="skills"><h2>Skills</h2><div class="grid">
+<div class="card"><h3>Data &amp; BI</h3><p>Python (pandas, NumPy) · SQL · Power BI · DAX · Excel · Plotly/Dash · Streamlit · Star-schema modelling · ETL · Data quality</p></div>
+<div class="card"><h3>Machine learning</h3><p>scikit-learn · XGBoost · TensorFlow/Keras · PyTorch · NLP · Anomaly detection</p></div>
+<div class="card"><h3>LLM &amp; tools</h3><p>LLM agents · RAG / TF-IDF retrieval · Prompt design · Git/GitHub · Docker · AWS (Certified Cloud Practitioner)</p></div>
+</div></section>
+
+<section id="experience"><h2>Experience &amp; education</h2><div class="timeline">
+<div><h3>Correctional Officer — Ontario Public Service, Sudbury Jail</h3><p class="muted">2026–present · Public service role; pursuing a long-term return to technology.</p></div>
+<div><h3>AI Data Work — Outlier AI (freelance)</h3><p class="muted">2025 · Multiple AI-response projects; reviewed large datasets for cleaning and quality.</p></div>
+<div><h3>Data Analyst Co-op — Neuraceptive AI</h3><p class="muted">May–Aug 2025</p></div>
+<div><h3>Systems Analyst — Chetna Fashion</h3><p class="muted">2022–2023 · Replaced handwritten reports and a two-year paper backlog with dashboards, weekly/monthly reporting and seasonal trend analysis.</p></div>
+<div><h3>IT Support Technician — Teleperformance</h3><p class="muted">2021 · 20–25 customers/day</p></div>
+</div>
+<p><strong>Graduate Certificate, Data Science &amp; AI (Dean’s List)</strong> — Loyalist College, 2025<br><strong>BSc Computer Science</strong> — Panjab University, 2022<br>AWS Certified Cloud Practitioner · IBM Data Science Professional Certificate · Agile Software Development</p></section>
+
+<section id="contact"><h2>Let’s talk</h2><p class="lead">Best fit: Data/BI Analyst, Systems Analyst, data-leaning Business Analyst — and teams building with LLM agents.</p>
+<div class="btns"><a class="btn" href="mailto:nainaman1200@gmail.com?subject=Data%2FBI%20role%20—%20Aman%20Nain">nainaman1200@gmail.com</a><a class="btn ghost" href="https://www.linkedin.com/in/amannain122">LinkedIn</a><a class="btn ghost" href="https://github.com/amannain122">github.com/amannain122</a></div></section>
+</div>
+<footer><div class="wrap">© 2026 Aman Nain · Sudbury, Ontario · Built as a static site, no build step.</div></footer>
+<script>
+const monthly={"2024-01":138449.88,"2024-02":152231.56,"2024-03":204347.78,"2024-04":224757.24,"2024-05":265827.08,"2024-06":274481.33,"2024-07":266091.3,"2024-08":240809.18,"2024-09":203026.11,"2024-10":164634.13,"2024-11":187003.73,"2024-12":236062.47,"2025-01":157004.39,"2025-02":161328.59,"2025-03":216476.6,"2025-04":252706.78,"2025-05":294063.15,"2025-06":286347.96,"2025-07":286242.77,"2025-08":261533.98,"2025-09":220177.56,"2025-10":191090.84,"2025-11":225770.66,"2025-12":268762.31};
+new Chart(document.getElementById('monthly'),{type:'line',data:{labels:Object.keys(monthly),datasets:[{label:'Net sales ($)',data:Object.values(monthly),borderColor:'#38bdf8',backgroundColor:'rgba(56,189,248,.15)',fill:true,tension:.35}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{x:{ticks:{color:'#9db0cc',maxTicksLimit:8},grid:{color:'#1e2c47'}},y:{ticks:{color:'#9db0cc',callback:v=>'$'+(v/1000)+'k'},grid:{color:'#1e2c47'}}}}});
+new Chart(document.getElementById('category'),{type:'doughnut',data:{labels:['Footwear','Home','Apparel','Accessories','Beauty'],datasets:[{data:[1673404.15,1239543.61,1209422.92,707020.31,549836.39],backgroundColor:['#38bdf8','#34d399','#f59e0b','#a78bfa','#f472b6']}]},options:{responsive:true,plugins:{legend:{labels:{color:'#e8eef8'}}}}});
+</script></body></html>
